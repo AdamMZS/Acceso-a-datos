@@ -1,0 +1,1057 @@
+[ {
+  "id" : 1,
+  "fecha" : "2026-01-15",
+  "responsable" : "Ana García",
+  "cantidad" : 3,
+  "equipo" : {
+    "id" : 63,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 2,
+  "fecha" : "2026-02-03",
+  "responsable" : "Carlos Ruiz",
+  "cantidad" : 5,
+  "equipo" : {
+    "id" : 64,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 3,
+  "fecha" : "2026-03-20",
+  "responsable" : "Lucía Méndez",
+  "cantidad" : 10,
+  "equipo" : {
+    "id" : 65,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 4,
+  "fecha" : "2026-04-11",
+  "responsable" : "Javier López",
+  "cantidad" : 1,
+  "equipo" : {
+    "id" : 66,
+    "nombre" : "Servidor Dell PowerEdge",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 5,
+  "fecha" : "2026-05-08",
+  "responsable" : "Marta Sánchez",
+  "cantidad" : 4,
+  "equipo" : {
+    "id" : 63,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 6,
+  "fecha" : "2026-06-19",
+  "responsable" : "Pedro Gómez",
+  "cantidad" : 2,
+  "equipo" : {
+    "id" : 64,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 7,
+  "fecha" : "2026-07-25",
+  "responsable" : "Elena Torres",
+  "cantidad" : 8,
+  "equipo" : {
+    "id" : 65,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 8,
+  "fecha" : "2026-09-02",
+  "responsable" : "Sofía Navarro",
+  "cantidad" : 6,
+  "equipo" : {
+    "id" : 63,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 9,
+  "fecha" : "2026-01-15",
+  "responsable" : "Ana García",
+  "cantidad" : 3,
+  "equipo" : {
+    "id" : 67,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 10,
+  "fecha" : "2026-02-03",
+  "responsable" : "Carlos Ruiz",
+  "cantidad" : 5,
+  "equipo" : {
+    "id" : 68,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 11,
+  "fecha" : "2026-03-20",
+  "responsable" : "Lucía Méndez",
+  "cantidad" : 10,
+  "equipo" : {
+    "id" : 69,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 12,
+  "fecha" : "2026-04-11",
+  "responsable" : "Javier López",
+  "cantidad" : 1,
+  "equipo" : {
+    "id" : 70,
+    "nombre" : "Servidor Dell PowerEdge",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 13,
+  "fecha" : "2026-05-08",
+  "responsable" : "Marta Sánchez",
+  "cantidad" : 4,
+  "equipo" : {
+    "id" : 67,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 14,
+  "fecha" : "2026-06-19",
+  "responsable" : "Pedro Gómez",
+  "cantidad" : 2,
+  "equipo" : {
+    "id" : 68,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 15,
+  "fecha" : "2026-07-25",
+  "responsable" : "Elena Torres",
+  "cantidad" : 8,
+  "equipo" : {
+    "id" : 69,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 16,
+  "fecha" : "2026-09-02",
+  "responsable" : "Sofía Navarro",
+  "cantidad" : 6,
+  "equipo" : {
+    "id" : 67,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 17,
+  "fecha" : "2026-01-15",
+  "responsable" : "Ana García",
+  "cantidad" : 3,
+  "equipo" : {
+    "id" : 71,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 18,
+  "fecha" : "2026-02-03",
+  "responsable" : "Carlos Ruiz",
+  "cantidad" : 5,
+  "equipo" : {
+    "id" : 72,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 19,
+  "fecha" : "2026-03-20",
+  "responsable" : "Lucía Méndez",
+  "cantidad" : 10,
+  "equipo" : {
+    "id" : 73,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 20,
+  "fecha" : "2026-04-11",
+  "responsable" : "Javier López",
+  "cantidad" : 1,
+  "equipo" : {
+    "id" : 74,
+    "nombre" : "Servidor Dell PowerEdge",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 21,
+  "fecha" : "2026-05-08",
+  "responsable" : "Marta Sánchez",
+  "cantidad" : 4,
+  "equipo" : {
+    "id" : 71,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 22,
+  "fecha" : "2026-06-19",
+  "responsable" : "Pedro Gómez",
+  "cantidad" : 2,
+  "equipo" : {
+    "id" : 72,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 23,
+  "fecha" : "2026-07-25",
+  "responsable" : "Elena Torres",
+  "cantidad" : 8,
+  "equipo" : {
+    "id" : 73,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 24,
+  "fecha" : "2026-09-02",
+  "responsable" : "Sofía Navarro",
+  "cantidad" : 6,
+  "equipo" : {
+    "id" : 71,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 25,
+  "fecha" : "2026-01-15",
+  "responsable" : "Ana García",
+  "cantidad" : 3,
+  "equipo" : {
+    "id" : 75,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 26,
+  "fecha" : "2026-02-03",
+  "responsable" : "Carlos Ruiz",
+  "cantidad" : 5,
+  "equipo" : {
+    "id" : 76,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 27,
+  "fecha" : "2026-03-20",
+  "responsable" : "Lucía Méndez",
+  "cantidad" : 10,
+  "equipo" : {
+    "id" : 77,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 28,
+  "fecha" : "2026-04-11",
+  "responsable" : "Javier López",
+  "cantidad" : 1,
+  "equipo" : {
+    "id" : 78,
+    "nombre" : "Servidor Dell PowerEdge",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 29,
+  "fecha" : "2026-05-08",
+  "responsable" : "Marta Sánchez",
+  "cantidad" : 4,
+  "equipo" : {
+    "id" : 75,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 30,
+  "fecha" : "2026-06-19",
+  "responsable" : "Pedro Gómez",
+  "cantidad" : 2,
+  "equipo" : {
+    "id" : 76,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 31,
+  "fecha" : "2026-07-25",
+  "responsable" : "Elena Torres",
+  "cantidad" : 8,
+  "equipo" : {
+    "id" : 77,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 32,
+  "fecha" : "2026-09-02",
+  "responsable" : "Sofía Navarro",
+  "cantidad" : 6,
+  "equipo" : {
+    "id" : 75,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 33,
+  "fecha" : "2026-01-15",
+  "responsable" : "Ana García",
+  "cantidad" : 3,
+  "equipo" : {
+    "id" : 79,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 34,
+  "fecha" : "2026-02-03",
+  "responsable" : "Carlos Ruiz",
+  "cantidad" : 5,
+  "equipo" : {
+    "id" : 80,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 35,
+  "fecha" : "2026-03-20",
+  "responsable" : "Lucía Méndez",
+  "cantidad" : 10,
+  "equipo" : {
+    "id" : 81,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 36,
+  "fecha" : "2026-04-11",
+  "responsable" : "Javier López",
+  "cantidad" : 1,
+  "equipo" : {
+    "id" : 82,
+    "nombre" : "Servidor Dell PowerEdge",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 37,
+  "fecha" : "2026-05-08",
+  "responsable" : "Marta Sánchez",
+  "cantidad" : 4,
+  "equipo" : {
+    "id" : 79,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 38,
+  "fecha" : "2026-06-19",
+  "responsable" : "Pedro Gómez",
+  "cantidad" : 2,
+  "equipo" : {
+    "id" : 80,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 39,
+  "fecha" : "2026-07-25",
+  "responsable" : "Elena Torres",
+  "cantidad" : 8,
+  "equipo" : {
+    "id" : 81,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 40,
+  "fecha" : "2026-09-02",
+  "responsable" : "Sofía Navarro",
+  "cantidad" : 6,
+  "equipo" : {
+    "id" : 79,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 41,
+  "fecha" : "2026-01-15",
+  "responsable" : "Ana García",
+  "cantidad" : 3,
+  "equipo" : {
+    "id" : 83,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 42,
+  "fecha" : "2026-02-03",
+  "responsable" : "Carlos Ruiz",
+  "cantidad" : 5,
+  "equipo" : {
+    "id" : 84,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 43,
+  "fecha" : "2026-03-20",
+  "responsable" : "Lucía Méndez",
+  "cantidad" : 10,
+  "equipo" : {
+    "id" : 85,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 44,
+  "fecha" : "2026-04-11",
+  "responsable" : "Javier López",
+  "cantidad" : 1,
+  "equipo" : {
+    "id" : 86,
+    "nombre" : "Servidor Dell PowerEdge",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 45,
+  "fecha" : "2026-05-08",
+  "responsable" : "Marta Sánchez",
+  "cantidad" : 4,
+  "equipo" : {
+    "id" : 83,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 46,
+  "fecha" : "2026-06-19",
+  "responsable" : "Pedro Gómez",
+  "cantidad" : 2,
+  "equipo" : {
+    "id" : 84,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 47,
+  "fecha" : "2026-07-25",
+  "responsable" : "Elena Torres",
+  "cantidad" : 8,
+  "equipo" : {
+    "id" : 85,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 48,
+  "fecha" : "2026-09-02",
+  "responsable" : "Sofía Navarro",
+  "cantidad" : 6,
+  "equipo" : {
+    "id" : 83,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 49,
+  "fecha" : "2026-01-15",
+  "responsable" : "Ana García",
+  "cantidad" : 3,
+  "equipo" : {
+    "id" : 87,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 50,
+  "fecha" : "2026-02-03",
+  "responsable" : "Carlos Ruiz",
+  "cantidad" : 5,
+  "equipo" : {
+    "id" : 88,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 51,
+  "fecha" : "2026-03-20",
+  "responsable" : "Lucía Méndez",
+  "cantidad" : 10,
+  "equipo" : {
+    "id" : 89,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 52,
+  "fecha" : "2026-04-11",
+  "responsable" : "Javier López",
+  "cantidad" : 1,
+  "equipo" : {
+    "id" : 90,
+    "nombre" : "Servidor Dell PowerEdge",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 53,
+  "fecha" : "2026-05-08",
+  "responsable" : "Marta Sánchez",
+  "cantidad" : 4,
+  "equipo" : {
+    "id" : 87,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 54,
+  "fecha" : "2026-06-19",
+  "responsable" : "Pedro Gómez",
+  "cantidad" : 2,
+  "equipo" : {
+    "id" : 88,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 55,
+  "fecha" : "2026-07-25",
+  "responsable" : "Elena Torres",
+  "cantidad" : 8,
+  "equipo" : {
+    "id" : 89,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 56,
+  "fecha" : "2026-09-02",
+  "responsable" : "Sofía Navarro",
+  "cantidad" : 6,
+  "equipo" : {
+    "id" : 87,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 57,
+  "fecha" : "2026-01-15",
+  "responsable" : "Ana García",
+  "cantidad" : 3,
+  "equipo" : {
+    "id" : 91,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 58,
+  "fecha" : "2026-02-03",
+  "responsable" : "Carlos Ruiz",
+  "cantidad" : 5,
+  "equipo" : {
+    "id" : 92,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 59,
+  "fecha" : "2026-03-20",
+  "responsable" : "Lucía Méndez",
+  "cantidad" : 10,
+  "equipo" : {
+    "id" : 93,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 60,
+  "fecha" : "2026-04-11",
+  "responsable" : "Javier López",
+  "cantidad" : 1,
+  "equipo" : {
+    "id" : 94,
+    "nombre" : "Servidor Dell PowerEdge",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 61,
+  "fecha" : "2026-05-08",
+  "responsable" : "Marta Sánchez",
+  "cantidad" : 4,
+  "equipo" : {
+    "id" : 91,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 62,
+  "fecha" : "2026-06-19",
+  "responsable" : "Pedro Gómez",
+  "cantidad" : 2,
+  "equipo" : {
+    "id" : 92,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 63,
+  "fecha" : "2026-07-25",
+  "responsable" : "Elena Torres",
+  "cantidad" : 8,
+  "equipo" : {
+    "id" : 93,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 64,
+  "fecha" : "2026-09-02",
+  "responsable" : "Sofía Navarro",
+  "cantidad" : 6,
+  "equipo" : {
+    "id" : 91,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 65,
+  "fecha" : "2026-01-15",
+  "responsable" : "Ana García",
+  "cantidad" : 3,
+  "equipo" : {
+    "id" : 95,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 66,
+  "fecha" : "2026-02-03",
+  "responsable" : "Carlos Ruiz",
+  "cantidad" : 5,
+  "equipo" : {
+    "id" : 96,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 67,
+  "fecha" : "2026-03-20",
+  "responsable" : "Lucía Méndez",
+  "cantidad" : 10,
+  "equipo" : {
+    "id" : 97,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 68,
+  "fecha" : "2026-04-11",
+  "responsable" : "Javier López",
+  "cantidad" : 1,
+  "equipo" : {
+    "id" : 98,
+    "nombre" : "Servidor Dell PowerEdge",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 69,
+  "fecha" : "2026-05-08",
+  "responsable" : "Marta Sánchez",
+  "cantidad" : 4,
+  "equipo" : {
+    "id" : 95,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 70,
+  "fecha" : "2026-06-19",
+  "responsable" : "Pedro Gómez",
+  "cantidad" : 2,
+  "equipo" : {
+    "id" : 96,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 71,
+  "fecha" : "2026-07-25",
+  "responsable" : "Elena Torres",
+  "cantidad" : 8,
+  "equipo" : {
+    "id" : 97,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 72,
+  "fecha" : "2026-09-02",
+  "responsable" : "Sofía Navarro",
+  "cantidad" : 6,
+  "equipo" : {
+    "id" : 95,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 73,
+  "fecha" : "2026-01-15",
+  "responsable" : "Ana García",
+  "cantidad" : 3,
+  "equipo" : {
+    "id" : 99,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 74,
+  "fecha" : "2026-02-03",
+  "responsable" : "Carlos Ruiz",
+  "cantidad" : 5,
+  "equipo" : {
+    "id" : 100,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 75,
+  "fecha" : "2026-03-20",
+  "responsable" : "Lucía Méndez",
+  "cantidad" : 10,
+  "equipo" : {
+    "id" : 101,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 76,
+  "fecha" : "2026-04-11",
+  "responsable" : "Javier López",
+  "cantidad" : 1,
+  "equipo" : {
+    "id" : 102,
+    "nombre" : "Servidor Dell PowerEdge",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 77,
+  "fecha" : "2026-05-08",
+  "responsable" : "Marta Sánchez",
+  "cantidad" : 4,
+  "equipo" : {
+    "id" : 99,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 78,
+  "fecha" : "2026-06-19",
+  "responsable" : "Pedro Gómez",
+  "cantidad" : 2,
+  "equipo" : {
+    "id" : 100,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 79,
+  "fecha" : "2026-07-25",
+  "responsable" : "Elena Torres",
+  "cantidad" : 8,
+  "equipo" : {
+    "id" : 101,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 80,
+  "fecha" : "2026-09-02",
+  "responsable" : "Sofía Navarro",
+  "cantidad" : 6,
+  "equipo" : {
+    "id" : 99,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 81,
+  "fecha" : "2026-01-15",
+  "responsable" : "Ana García",
+  "cantidad" : 3,
+  "equipo" : {
+    "id" : 103,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 82,
+  "fecha" : "2026-02-03",
+  "responsable" : "Carlos Ruiz",
+  "cantidad" : 5,
+  "equipo" : {
+    "id" : 104,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 83,
+  "fecha" : "2026-03-20",
+  "responsable" : "Lucía Méndez",
+  "cantidad" : 10,
+  "equipo" : {
+    "id" : 105,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 84,
+  "fecha" : "2026-04-11",
+  "responsable" : "Javier López",
+  "cantidad" : 1,
+  "equipo" : {
+    "id" : 106,
+    "nombre" : "Servidor Dell PowerEdge",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 85,
+  "fecha" : "2026-05-08",
+  "responsable" : "Marta Sánchez",
+  "cantidad" : 4,
+  "equipo" : {
+    "id" : 103,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 86,
+  "fecha" : "2026-06-19",
+  "responsable" : "Pedro Gómez",
+  "cantidad" : 2,
+  "equipo" : {
+    "id" : 104,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 87,
+  "fecha" : "2026-07-25",
+  "responsable" : "Elena Torres",
+  "cantidad" : 8,
+  "equipo" : {
+    "id" : 105,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 88,
+  "fecha" : "2026-09-02",
+  "responsable" : "Sofía Navarro",
+  "cantidad" : 6,
+  "equipo" : {
+    "id" : 103,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 89,
+  "fecha" : "2026-01-15",
+  "responsable" : "Ana García",
+  "cantidad" : 3,
+  "equipo" : {
+    "id" : 107,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 90,
+  "fecha" : "2026-02-03",
+  "responsable" : "Carlos Ruiz",
+  "cantidad" : 5,
+  "equipo" : {
+    "id" : 108,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 91,
+  "fecha" : "2026-03-20",
+  "responsable" : "Lucía Méndez",
+  "cantidad" : 10,
+  "equipo" : {
+    "id" : 109,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 92,
+  "fecha" : "2026-04-11",
+  "responsable" : "Javier López",
+  "cantidad" : 1,
+  "equipo" : {
+    "id" : 110,
+    "nombre" : "Servidor Dell PowerEdge",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 93,
+  "fecha" : "2026-05-08",
+  "responsable" : "Marta Sánchez",
+  "cantidad" : 4,
+  "equipo" : {
+    "id" : 107,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 94,
+  "fecha" : "2026-06-19",
+  "responsable" : "Pedro Gómez",
+  "cantidad" : 2,
+  "equipo" : {
+    "id" : 108,
+    "nombre" : "Monitor LG UltraWide 34",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 95,
+  "fecha" : "2026-07-25",
+  "responsable" : "Elena Torres",
+  "cantidad" : 8,
+  "equipo" : {
+    "id" : 109,
+    "nombre" : "Teclado Mecánico Keychron K2",
+    "categoria" : null,
+    "disponible" : null
+  }
+}, {
+  "id" : 96,
+  "fecha" : "2026-09-02",
+  "responsable" : "Sofía Navarro",
+  "cantidad" : 6,
+  "equipo" : {
+    "id" : 107,
+    "nombre" : "Portátil Dell XPS 15",
+    "categoria" : null,
+    "disponible" : null
+  }
+} ]
